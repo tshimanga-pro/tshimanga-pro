@@ -27,5 +27,5 @@ Improving OutFlow, including moving image uploads to permanent cloud storage
 Building more full-stack projects
 📫 Get in touch
 GitHub: @tshimanga-pro
-LinkedIn: linkedin.com/in/alpha-kumenda-ts
+LinkedIn: linkedin.com/in/alpha-tshimanga-kumenda/
 Email: alphandkum@gmail.com
